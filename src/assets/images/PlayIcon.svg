@@ -1,0 +1,10 @@
+<svg width="128" height="127" viewBox="0 0 128 127" fill="none" xmlns="http://www.w3.org/2000/svg">
+<foreignObject x="-3.125" y="-3.92334" width="134.25" height="134.25"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(2px);clip-path:url(#bgblur_0_1_1380_clip_path);height:100%;width:100%"></div></foreignObject><circle data-figma-bg-blur-radius="4" cx="64" cy="63.2017" r="63.125" fill="white" fill-opacity="0.2"/>
+<foreignObject x="9.19202" y="8.3938" width="109.616" height="109.616"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(2px);clip-path:url(#bgblur_1_1_1380_clip_path);height:100%;width:100%"></div></foreignObject><circle data-figma-bg-blur-radius="4" cx="63.9999" cy="63.2017" r="50.8079" fill="white" fill-opacity="0.3"/>
+<circle cx="64" cy="63.2016" r="40.0305" fill="white"/>
+<path d="M58.9314 71.2415L58.9314 53.6833L74.1372 62.4624L58.9314 71.2415Z" fill="#1436F5"/>
+<defs>
+<clipPath id="bgblur_0_1_1380_clip_path" transform="translate(3.125 3.92334)"><circle cx="64" cy="63.2017" r="63.125"/>
+</clipPath><clipPath id="bgblur_1_1_1380_clip_path" transform="translate(-9.19202 -8.3938)"><circle cx="63.9999" cy="63.2017" r="50.8079"/>
+</clipPath></defs>
+</svg>
